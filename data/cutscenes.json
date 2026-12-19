@@ -1,0 +1,623 @@
+[
+ {
+  "code": "mc01a",
+  "name": "FF_MC01A",
+  "offset": 64679358,
+  "size": 2383118,
+  "seconds": 141.6,
+  "lines": [
+   {
+    "id": "mc01a_01_troy",
+    "role": "troy",
+    "en": ". . .anyway, when I couldn’t pinpoint the exact location of my humble “summer cottage” in the Hamptons, she dropped me right there. Cold!! Damn I looked like an idiot, still holding the drinks I'd been paying for all night! Well, who cares, you know, her loss – hey, pop the clutch and lets get on with it - what’s top of the work sheet today, bro´. . .?",
+    "tr": "...neyse, Hamptons'taki mütevazı yazlığımın tam yerini tarif edemeyince kız beni oracıkta ekip gitti. İnsaf be! Bütün gece içkileri ben ısmarlamışım, bir de elimde kadehlerle salak gibi kalakaldım! Aman, bana ne, kendi kaybeder. Hadi, çek şu ayağını debriyajdan da yola koyulalım. Bugün listede ilk ne var, kardeşim...?",
+    "span": [
+     3.58,
+     24.3
+    ]
+   },
+   {
+    "id": "mc01a_02_chris",
+    "role": "chris",
+    "en": "Mmm, let’s see. . . Isabella Angelina, a condo in Midtown Manhattan – drain plug and leaky garbage disposal. . .",
+    "tr": "Hımm, bakalım... İzabella Ancelina, Midtaun Menhettın'da bir daire. Lavabo tıpası bir de su sızdıran çöp öğütücüsü...",
+    "span": [
+     25.74,
+     32.14
+    ]
+   },
+   {
+    "id": "mc01a_03_troy",
+    "role": "troy",
+    "en": "Do we have to get the crappiest route EVERY Monday morning? I wish for once we'd get a fancy condo on the east side with a beau…whoa, Isabella Angewhatever -  she's that hot spokesbabe for the “Warning Against Reds” movement? Saw her on TV yesterday!",
+    "tr": "HER pazartesi sabahı en berbat güzergâh bize mi düşmek zorunda? Bir kere de East Side'da lüks bir daireye gitsek, kapıyı da güzel bir... Hop, bir dakika! İzabella Angebilmemne, şu Kızıllara Karşı Uyarı hareketinin fıstık gibi sözcüsü değil mi o? Dün televizyonda gördüm!",
+    "span": [
+     32.92,
+     51.08
+    ]
+   },
+   {
+    "id": "mc01a_04_chris",
+    "role": "chris",
+    "en": "No idea - besides, I don't follow all that conspiracy crap like you do.",
+    "tr": "Hiçbir fikrim yok. Hem ben senin gibi o saçma sapan komplo teorilerini takip etmiyorum.",
+    "span": [
+     52.24,
+     56.8
+    ]
+   },
+   {
+    "id": "mc01a_05_troy",
+    "role": "troy",
+    "en": "Whaddaya mean, \"conspiracy crap\"? Doesn’t the Soviet invasion of South America bother you? You need a reality check, bro'. Know what? Next thing you know you'll be waking up under a Russian flag, and you won't think it's \"conspiracy crap\" then!!",
+    "tr": "Ne demek saçma sapan komplo teorileri? Sovyetlerin Güney Amerika'yı işgal etmesi seni hiç rahatsız etmiyor mu? Aç gözünü artık, kardeşim. Bak, sana ne diyeyim? Bir sabah uyanıp tepende Rus bayrağını görünce bakalım hâlâ saçma sapan komplo teorileri diyebilecek misin?!",
+    "span": [
+     58.22,
+     71.38
+    ]
+   },
+   {
+    "id": "mc01a_06_chris",
+    "role": "chris",
+    "en": "Riiight. . .",
+    "tr": "Hee, tabii...",
+    "span": [
+     71.9,
+     73.4
+    ]
+   },
+   {
+    "id": "mc01a_07_troy",
+    "role": "troy",
+    "en": "You're so in denial! Try listening to those \"Warning Against Reds\" guys. Speaking of which, how 'bout this first stop? I’d really like to check out the plumbing on that Isabella chick. . .",
+    "tr": "Gerçekleri hiç göresin yok! Bir de şu Kızıllara Karşı Uyarı tayfasına kulak versen. Lafı açılmışken, ilk durağımıza ne diyorsun? Şu İzabella'nın tesisatını şöyle bir gözden geçirmeyi çok isterim doğrusu...",
+    "span": [
+     74.04,
+     83.82
+    ]
+   },
+   {
+    "id": "mc01a_08_troy",
+    "role": "troy",
+    "en": "Hello? Plumbers on Patrol. Anybody home. . .?",
+    "tr": "Alo? Tesisatçılar Devriyede. Evde kimse var mı...?",
+    "span": [
+     85.98,
+     91.74
+    ]
+   },
+   {
+    "id": "mc01a_09_troy",
+    "role": "troy",
+    "en": "Phew, no wonder – Sister Sludge sure needs a drain surgeon here…",
+    "tr": "Öf, belli oldu niye çağırdığı. Bizim Pasaklı Hanım'ın giderine cerrahi müdahale şart...",
+    "span": [
+     94.3,
+     98.42
+    ]
+   },
+   {
+    "id": "mc01a_10_sovietofficer",
+    "role": "sovietofficer",
+    "en": "There’s one here-freeze! Don’t move! Remain calm, citizen!",
+    "tr": "Burada biri var! Dur! Kıpırdama! Sakin ol, yurttaş!",
+    "span": [
+     100.62,
+     104.82
+    ]
+   },
+   {
+    "id": "mc01a_11_troy",
+    "role": "troy",
+    "en": "Whoa – stay cool, man. . . I’m just the plumber. . .",
+    "tr": "Hop, sakin ol dostum... Ben sadece tesisatçıyım...",
+    "span": [
+     105.08,
+     107.26
+    ]
+   },
+   {
+    "id": "mc01a_12_tatarin",
+    "role": "tatarin",
+    "en": "Where is your girlfriend, citizen?",
+    "tr": "Kız arkadaşın nerede, yurttaş?",
+    "span": [
+     109.26,
+     111.36
+    ]
+   },
+   {
+    "id": "mc01a_13_troy",
+    "role": "troy",
+    "en": "Girlfriend. . .? Hey, she’s not. . .",
+    "tr": "Kız arkadaşım mı...? Yahu, o benim...",
+    "span": [
+     112.46,
+     114.0
+    ]
+   },
+   {
+    "id": "mc01a_14_tatarin",
+    "role": "tatarin",
+    "en": "I will ask again: Where is Isabella Angelina? Mmm. . .?",
+    "tr": "Tekrar soruyorum: İzabella Ancelina nerede? Hı...?",
+    "span": [
+     116.28,
+     120.5
+    ]
+   },
+   {
+    "id": "mc01a_15_troy",
+    "role": "troy",
+    "en": "What her?! Look, I think. . .  I mean, she's, look, she's not. . .",
+    "tr": "Ne, o mu?! Bak, sanırım... Yani, o şey, bak, o benim...",
+    "span": [
+     121.3,
+     124.68
+    ]
+   },
+   {
+    "id": "mc01a_16_soviet",
+    "role": "soviet",
+    "en": "Well. . . Isabella cannot be far from here, bomb the place to pieces.",
+    "tr": "Pekâlâ... İzabella fazla uzaklaşmış olamaz. Burayı bombalayıp yerle bir edin.",
+    "span": [
+     129.32,
+     133.96
+    ]
+   },
+   {
+    "id": "mc01a_17_troy",
+    "role": "troy",
+    "en": "I wanna see a lawyer, buddy!",
+    "tr": "Avukatımı istiyorum, dostum!",
+    "span": [
+     134.22,
+     135.42
+    ]
+   }
+  ]
+ },
+ {
+  "code": "mc01b",
+  "name": "FF_MC01B",
+  "offset": 67062476,
+  "size": 1160987,
+  "seconds": 88.92,
+  "lines": [
+   {
+    "id": "mc01b_01_tatiana",
+    "role": "tatiana",
+    "en": "Citizens of New York and comrades from The Soviet Armed Forces – welcome to our first news broadcast after today’s events. My name is Tatiana Kempinski, and I will be your regular news anchor from now on. We hope in time to obtain the  cooperation of most of your familiar TV personalities, once they return from a re-education program at our training facilities in Alaska. Meanwhile, I will make sure you get all necessary information about our efforts to restore peace and stability in your troubled country.",
+    "tr": "Nü York yurttaşları ve Sovyet Silahlı Kuvvetlerinden yoldaşlar, bugünkü olayların ardından ilk haber bültenimize hoş geldiniz. Ben Tatiana Kempinski. Bundan böyle haberleri sizlere ben sunacağım. Ekranlardan tanıdığınız pek çok ismin, Alaska'daki eğitim tesislerimizde görecekleri yeniden eğitimden döndüklerinde bizimle iş birliği yapacağını umuyoruz. O zamana kadar, sıkıntılı günler geçiren ülkenizde barış ve istikrarı yeniden sağlama çabalarımız hakkında bilmeniz gereken her şeyi sizlere ben aktaracağım.",
+    "span": [
+     7.94,
+     43.26
+    ]
+   },
+   {
+    "id": "mc01b_02_tatiana",
+    "role": "tatiana",
+    "en": "Our Soviet leaders have been concerned for years by the plight of the poor American people, suffering under a corrupt regime. Today, we have finally succeeded in liberating the suppressed masses of Americans from further hardship, and we will soon restore law and order in a new rule of government. And we expect and believe that every citizen will swear allegiance to this new order. Cooperate, and you will reap all the benefits of the Soviet system – all measures of resistance will be futile and dealt with swiftly.",
+    "tr": "Sovyet liderlerimiz, yozlaşmış bir rejimin boyunduruğu altında ezilen zavallı Amerikan halkının hâlinden yıllardır kaygı duyuyordu. Bugün nihayet milyonlarca Amerikalının çektiği çileye son verdik. Çok yakında yeni yönetimimizle kanun ve düzeni yeniden hâkim kılacağız. Her yurttaşın bu yeni düzene bağlılık yemini etmesini bekliyor ve buna yürekten inanıyoruz. Bizimle iş birliği yaparsanız Sovyet sisteminin tüm nimetlerinden yararlanırsınız. Her türlü direniş girişimi sonuçsuz kalacak ve derhâl bastırılacaktır.",
+    "span": [
+     43.26,
+     71.88
+    ]
+   },
+   {
+    "id": "mc01b_04_tatiana",
+    "role": "tatiana",
+    "en": "Our great leader, comrade General Tatarin, will be addressing the nation later. So – on behalf of the dedicated staff here at the studio, and the glorious Soviet Armed Forces: Welcome, New York – to a better future!",
+    "tr": "Ulu önderimiz Yoldaş General Tatarin, ilerleyen saatlerde ulusa seslenecek. Stüdyomuzun özverili çalışanları ve şanlı Sovyet Silahlı Kuvvetleri adına sesleniyorum: Daha güzel bir geleceğe hoş geldin, Nü York!",
+    "span": [
+     71.88,
+     87.26
+    ]
+   }
+  ]
+ },
+ {
+  "code": "mc02",
+  "name": "FF_MC02",
+  "offset": 70704757,
+  "size": 1464947,
+  "seconds": 108.4,
+  "lines": [
+   {
+    "id": "mc02_01_tatiana",
+    "role": "tatiana",
+    "en": "This is Tatiana Kempinski at SAFN studios in New York – in today’s headlines: A downtown precinct was attacked by rebels earlier today. The attackers freed several rebel detainees. There are reports of many casualties.",
+    "tr": "Ben Tatiana Kempinski, Nü York'taki Se A Fe Ne stüdyolarından bildiriyorum. İşte günün manşetleri: İsyancılar bugün şehir merkezinde bir polis karakoluna saldırdı. Saldırganlar gözaltındaki bir grup isyancıyı serbest bıraktı. Çok sayıda ölü ve yaralı olduğu bildiriliyor.",
+    "span": [
+     8.72,
+     24.44
+    ]
+   },
+   {
+    "id": "mc02_02_tatiana",
+    "role": "tatiana",
+    "en": "Several witnesses confirm that the raid was carried out by a small group of armed rebels, headed by an individual who authorities believe to be the new leader of the resistance.",
+    "tr": "Görgü tanıkları, baskını küçük bir silahlı isyancı grubunun düzenlediğini doğruladı. Yetkililer, grubun başındaki kişinin direnişin yeni lideri olduğu görüşünde.",
+    "span": [
+     25.18,
+     35.38
+    ]
+   },
+   {
+    "id": "mc02_03_tatiana",
+    "role": "tatiana",
+    "en": "Isabella Angelina, seen in these pictures, is an important member of the underground resistance movement, and the operation looked like a carefully planned and executed rescue attempt. The group was led by a shadowy figure as yet unidentified, but believed to be a male Caucasian in his early thirties. Earlier today I interviewed our leader General Tatarin on the situation.",
+    "tr": "Görüntülerdeki İzabella Ancelina, yeraltı direniş hareketinin önde gelen isimlerinden. Görünüşe göre bu, titizlikle planlanıp yürütülmüş bir kurtarma operasyonuydu. Grubun başındaki esrarengiz kişinin kimliği henüz belirlenemedi ancak otuzlu yaşlarının başında beyaz bir erkek olduğu sanılıyor. Bugün konuyla ilgili olarak liderimiz General Tatarin'le görüştüm.",
+    "span": [
+     36.38,
+     59.64
+    ]
+   },
+   {
+    "id": "mc02_04_tatarin",
+    "role": "tatarin",
+    "en": "This sort of action against the Soviet Liberation Army will not be tolerated, and such attacks only increase tension here. However, I assure you that this was an isolated event, and we have restored peace and stability.",
+    "tr": "Sovyet Kurtuluş Ordusuna karşı bu tür eylemlere göz yumulmayacaktır. Bu saldırılar burada gerginliği artırmaktan başka bir işe yaramıyor. Ancak size temin ederim ki bu münferit bir olaydı. Huzur ve istikrarı yeniden sağladık.",
+    "span": [
+     60.22,
+     74.86
+    ]
+   },
+   {
+    "id": "mc02_05_tatiana",
+    "role": "tatiana",
+    "en": "That was General Tatarin earlier today. On the phone now from Governor’s Island is comrade Colonel Bulba, Head of KGB.",
+    "tr": "General Tatarin'in bugün yaptığı açıklamayı dinlediniz. Şimdi telefon hattımızda Governor's Aylınd'dan KGB Başkanı Yoldaş Albay Bulba var.",
+    "span": [
+     75.46,
+     84.32
+    ]
+   },
+   {
+    "id": "mc02_06_bulba",
+    "role": "bulba",
+    "en": "Comrade Kempinski: These people are not rebels from proletariat. This “freedom phantom” is vigilante – a terrorist! But they are few, and will be executed when caught – after a trial, of course.",
+    "tr": "Yoldaş Kempinski, bunlar proletaryanın bağrından kopmuş isyancılar değil. Şu Özgürlük Hayaleti denen adam kendi adaletini kendi dağıtan biri, bir terörist! Ama sayıları az. Yakalandıklarında idam edilecekler. Tabii yargılandıktan sonra.",
+    "span": [
+     84.84,
+     99.42
+    ]
+   },
+   {
+    "id": "mc02_07_tatiana",
+    "role": "tatiana",
+    "en": "And on this reassuring note, let’s look at the forecast – what’s in store for us on weather front tomorrow, comrade Ilyana…?",
+    "tr": "İçimize su serpen bu sözlerin ardından hava durumuna geçelim. Yarın bizi nasıl bir hava bekliyor, Yoldaş Ilyana...?",
+    "span": [
+     99.98,
+     107.32
+    ]
+   }
+  ]
+ },
+ {
+  "code": "mc03",
+  "name": "FF_MC03",
+  "offset": 72169704,
+  "size": 1480569,
+  "seconds": 101.96,
+  "lines": [
+   {
+    "id": "mc03_01_tatiana",
+    "role": "tatiana",
+    "en": "Good evening - this is Tatiana Kempinski at SAFN studios in New York. Autumn is definitely here – there’s a chill in the air, but the citizens of New York are coping, thanks to the many Soviet engineers working overtime to repair the many power stations that were damaged during the recent rash of rebel attacks. “Freedom Phantom”, the mythical figure that has eluded our troops and orchestrated so many surprise attacks on central installations, is thought to be responsible. Earlier today comrade General Tatarin had this comment.",
+    "tr": "İyi akşamlar. Ben Tatiana Kempinski, Nü York'taki Se A Fe Ne stüdyolarından sesleniyorum. Sonbahar artık kendini iyice hissettiriyor. Havalar serinledi ama Nü York halkı soğukla başa çıkıyor. Bunu, son dönemde art arda gelen isyancı saldırılarında hasar gören çok sayıda elektrik santralini onarmak için gece gündüz çalışan Sovyet mühendislerine borçluyuz. Saldırıların ardında, birliklerimizin elinden kaçmayı başaran ve kilit tesislere sayısız baskın düzenleyen o efsanevi kişinin, Özgürlük Hayaletinin olduğu sanılıyor. Yoldaş General Tatarin bugün şu açıklamayı yaptı.",
+    "span": [
+     9.08,
+     44.8
+    ]
+   },
+   {
+    "id": "mc03_02_tatarin",
+    "role": "tatarin",
+    "en": "All that this “Freedom Phantom character” and his rabid followers are really achieving is punishing the citizens of New York with these attacks – They really must stop for the sake of the people; we simply cannot get the food and the power situation under control until we can guarantee the safety of the hard working men and women of this administration.",
+    "tr": "Şu Özgürlük Hayaleti denen adamla gözü dönmüş yandaşlarının bu saldırılarla yaptığı tek şey Nü York halkını cezalandırmak. Halkın iyiliği için artık buna son vermeliler. Yönetimimiz için canla başla çalışan kadın ve erkeklerin güvenliğini sağlayana kadar gıda ve elektrik sorununu çözmemiz mümkün değil.",
+    "span": [
+     45.12,
+     67.66
+    ]
+   },
+   {
+    "id": "mc03_03_reporter",
+    "role": "reporter",
+    "en": "Comrade Tatarin - Colonel Bulba, says that the situation will only get under control once “The Phantom” is found and eliminated, and if this doesn’t happen soon, severe measures will be taken against any collaborators and all others helping them. What are your comments on that?",
+    "tr": "Yoldaş Tatarin, Albay Bulba durumun ancak Hayalet bulunup ortadan kaldırıldığında kontrol altına alınabileceğini söylüyor. Bunun yakında gerçekleşmemesi hâlinde iş birlikçilere ve onlara yardım eden herkese karşı sert önlemler alınacağını belirtiyor. Buna ne diyorsunuz?",
+    "span": [
+     68.54,
+     82.42
+    ]
+   },
+   {
+    "id": "mc03_04_tatarin",
+    "role": "tatarin",
+    "en": ". . . hmmm…we hope to resolve this in. . . civilized way without further collateral damage. . . we are here to restore stability, not disrupt it. . . no further questions, please - spasiba.",
+    "tr": "... Hımm... Bu meseleyi... daha fazla masum insan zarar görmeden, medeni bir şekilde çözmeyi umuyoruz... Buraya istikrarı bozmaya değil, yeniden sağlamaya geldik... Başka soru almayayım lütfen. Spasiba.",
+    "span": [
+     84.38,
+     96.56
+    ]
+   },
+   {
+    "id": "mc03_05_tatiana",
+    "role": "tatiana",
+    "en": "We will be back after  a short break – stay with us!",
+    "tr": "Kısa bir aradan sonra yeniden birlikte olacağız. Bizden ayrılmayın!",
+    "span": [
+     97.56,
+     101.36
+    ]
+   }
+  ]
+ },
+ {
+  "code": "mc05",
+  "name": "FF_MC05",
+  "offset": 73650273,
+  "size": 1897793,
+  "seconds": 137.32,
+  "lines": [
+   {
+    "id": "mc05_01_tatiana",
+    "role": "tatiana",
+    "en": "We have breaking news in the war against the rebels. Earlier tonight a rebel stronghold was successfully captured by our troops. The head of the group is  one of the most prominent leaders and symbols of the underground resistance;  none other than the brother of the alleged “Freedom Phantom”. The “Phantom” has been unmasked; his real name is Christopher Stone, a 32 year old plumber.",
+    "tr": "İsyancılara karşı yürütülen savaşta bir son dakika gelişmesi var. Bu akşam birliklerimiz isyancıların bir kalesini ele geçirdi. Grubun başındaki isim, yeraltı direnişinin en önemli liderlerinden ve simgelerinden biri. Kendisi, sözde Özgürlük Hayaletinin öz kardeşi. Hayaletin maskesi düştü. Gerçek adı Kristofır Stoun, otuz iki yaşında bir su tesisatçısı.",
+    "span": [
+     8.92,
+     33.24
+    ]
+   },
+   {
+    "id": "mc05_02_tatiana",
+    "role": "tatiana",
+    "en": "After a brief interrogation by our intelligence officers, the brother - Troy Stone - confessed to his participation in many crimes carried out by the rebel group. Now repentant, Troy Stone has agreed to send a plea to his brother to stop further terrorist activities. We take you live to a press conference at City Hall. . .",
+    "tr": "İstihbarat görevlilerimizin kısa sorgusunun ardından kardeşi Troy Stoun, isyancı grubun işlediği pek çok suça katıldığını itiraf etti. Pişmanlığını dile getiren Troy Stoun, terör eylemlerine son vermesi için ağabeyine çağrıda bulunmayı kabul etti. Şimdi belediye binasındaki basın toplantısına canlı bağlanıyoruz...",
+    "span": [
+     33.52,
+     51.7
+    ]
+   },
+   {
+    "id": "mc05_03_tatarin",
+    "role": "tatarin",
+    "en": "Citizens of New York: A dark chapter in your history is drawing to a close. Here now, is the brother of the “Freedom Phantom”, with a special plea to his brother to desist from further fighting.",
+    "tr": "Nü York halkı! Tarihinizin karanlık bir sayfası kapanmak üzere. Şimdi karşınızda Özgürlük Hayaletinin kardeşi var. Ağabeyine silah bırakması için özel bir çağrıda bulunacak.",
+    "span": [
+     51.7,
+     68.28
+    ]
+   },
+   {
+    "id": "mc05_04_troy",
+    "role": "troy",
+    "en": ". . .ahem…mmm. . . M-my brother and I were just bored, and sort of drifted into crime at a young age due to a lack of direction, ideals and playing video games all night - violent ones. The society we grew up in kind of abandoned us, but it’s never too late to straighten out. So um, Chris – for my sake, and the sake of the New System - I beg you to stop your terrorist activities. Surrender to the authorities, and they will treat you fairly – the Soviet government gives you their word of honor - just please do as they ask!",
+    "tr": "... Öhöm... Hımm... A-ağabeyimle ben sadece sıkılıyorduk. Hayatta ne bir amacımız vardı ne de bir idealimiz. Bir de sabahlara kadar video oyunları oynardık, hani şu şiddet dolu olanlardan. Derken küçük yaşta suça sürüklendik. İçinde büyüdüğümüz toplum bizi bir bakıma yüzüstü bıraktı ama doğru yolu bulmak için hiçbir zaman geç değil. Yani, şey, Kris... Benim hatırım için, Yeni Düzen'in hatırı için yalvarıyorum sana, şu terör eylemlerine son ver. Yetkililere teslim ol, sana adil davranacaklar. Sovyet hükümeti şeref sözü veriyor. Ne olur, dediklerini yap!",
+    "span": [
+     71.72,
+     114.58
+    ]
+   },
+   {
+    "id": "mc05_05_tatiana",
+    "role": "tatiana",
+    "en": "It is obvious that our heroic Soviet Army has once again. . .",
+    "tr": "Görüldüğü gibi kahraman Sovyet Ordumuz bir kez daha...",
+    "span": [
+     114.9,
+     118.66
+    ]
+   },
+   {
+    "id": "mc05_06_troy",
+    "role": "troy",
+    "en": "Everything I said was LIES! They forced me, Chris! Don’t believe their stinking propaganda! KEEP FIGHTING!!! SET US ALL FREE!!! Uuuurgh. . . Arrrg. . . GET YOUR HANDS. . .",
+    "tr": "Söylediklerimin hepsi YALANDI! Beni zorladılar, Kris! O iğrenç propagandalarına inanma! SAVAŞMAYA DEVAM ET!!! HEPİMİZİ KURTAR!!! Aaaah... Ahhh... ÇEKİN ELLERİNİZİ...",
+    "span": [
+     118.66,
+     124.2
+    ]
+   },
+   {
+    "id": "mc05_07_tatiana",
+    "role": "tatiana",
+    "en": "Ahem! And. . . now to the weather for tomorrow - I hear it's getting colder, Comrade Ilyana?",
+    "tr": "Öhöm! Ve... şimdi de yarınki hava durumu. Duyduğuma göre hava daha da soğuyacakmış, öyle mi Yoldaş Ilyana?",
+    "span": [
+     128.86,
+     133.8
+    ]
+   }
+  ]
+ },
+ {
+  "code": "mc06",
+  "name": "FF_MC06",
+  "offset": 75548066,
+  "size": 2051715,
+  "seconds": 152.2,
+  "lines": [
+   {
+    "id": "mc06_01_tatiana",
+    "role": "tatiana",
+    "en": "This is Tatiana Kempinski at SAFN studios in New York: The Soviet Armed Forces have tonight declared a total victory over the underground rebellion. After numerous barbaric attacks by the rebels on Soviet bases in each borough of New York, the situation is finally under control. We continue to receive reports of minor incidents around the city, but it is clear that the rebels have been defeeated. Tragically, our beloved Commander-in-Chief General Tatarin has paid the ultimate price in his relentless fight against the “Freedom Phantom” and his henchmen. He was assassinated earlier tonight in a dastardly rebel ambush. We go now live to Governor’s Island, where the funeral ceremony is about to commence.",
+    "tr": "Ben Tatiana Kempinski, Nü York'taki Se A Fe Ne stüdyolarından bildiriyorum. Sovyet Silahlı Kuvvetleri bu gece yeraltı direnişine karşı kesin zafer ilan etti. İsyancıların Nü York'un her ilçesindeki Sovyet üslerine düzenlediği sayısız barbarca saldırının ardından durum nihayet kontrol altında. Şehrin çeşitli yerlerinden hâlâ küçük çaplı olay haberleri geliyor ama isyancıların yenilgiye uğradığı artık açık. Ne yazık ki sevgili Başkomutanımız General Tatarin, Özgürlük Hayaleti ve adamlarına karşı verdiği amansız mücadeleyi canıyla ödedi. Bu akşam isyancıların kurduğu hain bir pusuda suikasta kurban gitti. Şimdi cenaze töreninin başlamak üzere olduğu Governor's Aylınd'a canlı bağlanıyoruz.",
+    "span": [
+     8.7,
+     55.2
+    ]
+   },
+   {
+    "id": "mc06_02_bulba",
+    "role": "bulba",
+    "en": "Comrades! This is indeed a day of infamy. We are gathered here today to bid farewell to our great leader. We came to restore law and order, to secure peace and stability in this region and save the American citizens from brutality and exploitation – and this is the brave General's reward. He shall not have died in vain – as 2nd in command, I respectfully take his place, and I vow today to track down the cowardly scum who committed this outrage. . . I swear revenge today, on the so-called “Freedom Phantom” Christopher Stone and puny 'army' of remaining rebels for the brutal killing of our beloved leader Tatarin. Stone, your days are numbered – you and your followers will be flushed out and destroyed like sewer rats! Long live the Soviet Union! Long live the Revolution! Long live Soviet Government of The United States!",
+    "tr": "Yoldaşlar! Bugün gerçekten de bir utanç günü. Ulu önderimize veda etmek için burada toplandık. Biz buraya kanun ve düzeni yeniden hâkim kılmaya, bölgede barış ve istikrarı sağlamaya, Amerikan halkını zulümden ve sömürüden kurtarmaya geldik. İşte cesur generalimize reva görülen ödül! Ölümü boşa gitmeyecek. Komuta zincirinde ondan sonra gelen kişi olarak saygıyla görevini devralıyor ve bu alçaklığı yapan korkak pislikleri bulacağıma bugün burada ant içiyorum... Sevgili liderimiz Tatarin'in vahşice katledilmesinin intikamını sözde Özgürlük Hayaleti Kristofır Stoun'dan ve geriye kalan bir avuç isyancıdan oluşan o zavallı 'ordusundan' alacağıma yemin ediyorum. Stoun, günlerin sayılı! Seni de yandaşlarını da lağım fareleri gibi deliklerinizden çıkarıp yok edeceğiz! Yaşasın Sovyetler Birliği! Yaşasın Devrim! Yaşasın Birleşik Devletler Sovyet Hükümeti!",
+    "span": [
+     62.3,
+     135.74
+    ]
+   }
+  ]
+ },
+ {
+  "code": "mc07",
+  "name": "FF_MC07",
+  "offset": 77599781,
+  "size": 1763134,
+  "seconds": 116.64,
+  "lines": [
+   {
+    "id": "mc07_01_chris",
+    "role": "chris",
+    "en": "New Yorkers, fellow Americans. . . I am Chris Stone, the so-called \"Freedom Phantom\". I stand before you today a free man and I vow to die a free man. Like you my world was shattered eight long months ago. I watched as my family and friends were tortured, captured and killed. I have nothing left of my former life. . . except the hope for a better future. . . a better future for our children - the American dream. I for one still believe in that dream. We've read this in our schoolbooks as children, now is the time for us to embrace those ideals and stand up against the weight of Tyranny. We have a duty to ourselves to throw off our oppressors. When I look around this city I do not see smoldering ruins. . . no, instead I see a sleeping army, ready to awaken.  The world is watching us now. . . how we respond will prove our claim. I stand before you and the world today to reaffirm the pledge our forefathers made to each other, and for each of us - to protect our lives, our fortunes and our self-worth. So I ask you now to take up arms against the evil invaders and yell in their faces that THEY WILL NEVER TAKE OUR FREEDOM!!",
+    "tr": "Nü Yorklular, Amerikalı yurttaşlarım... Ben Kris Stoun, namıdiğer Özgürlük Hayaleti. Bugün karşınızda özgür bir insan olarak duruyorum ve özgür bir insan olarak öleceğime ant içiyorum. Sekiz uzun ay önce sizin gibi benim de dünyam başıma yıkıldı. Gözlerimin önünde ailemi, dostlarımı esir aldılar, onlara işkence ettiler, onları öldürdüler. Eski hayatımdan geriye hiçbir şey kalmadı... Daha güzel bir gelecek umudu dışında... Çocuklarımız için daha güzel bir gelecek. Amerikan rüyası. Ben hâlâ o rüyaya inanıyorum. Çocukken bunları ders kitaplarımızda okuduk. Şimdi o ideallere sahip çıkma, bizi ezen zorbalığa karşı ayağa kalkma zamanı. Bize zulmedenlerin boyunduruğundan kurtulmayı kendimize borçluyuz. Bu şehre baktığımda dumanı tüten harabeler görmüyorum... Hayır, uyanmaya hazır, uyuyan bir ordu görüyorum. Şu an bütün dünya bizi izliyor... Sözümüzün arkasında durduğumuzu yapacaklarımızla göstereceğiz. Bugün sizin ve dünyanın huzurunda, atalarımızın birbirlerine ve hepimiz adına verdikleri sözü yineliyorum: Canımızı, malımızı ve onurumuzu koruyacağız. Şimdi sizden istiyorum ki bu zalim işgalcilere karşı silaha sarılın ve yüzlerine haykırın: ÖZGÜRLÜĞÜMÜZÜ ASLA ELİMİZDEN ALAMAYACAKSINIZ!!",
+    "span": [
+     1.88,
+     95.2
+    ]
+   }
+  ]
+ },
+ {
+  "code": "mc09",
+  "name": "FF_MC09",
+  "offset": 79362915,
+  "size": 1613728,
+  "seconds": 108.96,
+  "lines": [
+   {
+    "id": "mc09_01_chris",
+    "role": "chris",
+    "en": "Damn it! They're breaking up the ice - HEAD FOR THE SHORE AS FAST AS YOU CAN!",
+    "tr": "Kahretsin! Buzu parçalıyorlar! VAR GÜCÜNÜZLE KIYIYA KOŞUN!",
+    "span": [
+     45.72,
+     49.34
+    ]
+   }
+  ]
+ },
+ {
+  "code": "mc10",
+  "name": "FF_MC10",
+  "offset": 80976643,
+  "size": 4186876,
+  "seconds": 265.14,
+  "lines": [
+   {
+    "id": "mc10_01_isabella",
+    "role": "isabella",
+    "en": "Hey, Chris – I’ve been looking all over for you - what’s wrong? Why don’t you celebrate with me and the rest of the crowd?",
+    "tr": "Hey, Kris! Her yerde seni arıyorum. Neyin var? Neden gelip benimle, herkesle birlikte kutlamıyorsun?",
+    "span": [
+     3.78,
+     11.08
+    ]
+   },
+   {
+    "id": "mc10_02_chris",
+    "role": "chris",
+    "en": "There's nothing for me to celebrate - they'll be back - with bigger guns and more soldiers.",
+    "tr": "Benim kutlayacak bir şeyim yok. Geri gelecekler. Daha ağır silahlarla, daha çok askerle.",
+    "span": [
+     11.76,
+     17.98
+    ]
+   },
+   {
+    "id": "mc10_03_isabella",
+    "role": "isabella",
+    "en": "I know how you feel, but you stood up for what you believed in, you fought for freedom. And you won, Chris - we all won.",
+    "tr": "Ne hissettiğini biliyorum ama sen inandığın şeyin arkasında durdun. Özgürlük için savaştın. Ve kazandın, Kris. Hepimiz kazandık.",
+    "span": [
+     18.58,
+     27.66
+    ]
+   },
+   {
+    "id": "mc10_04_chris",
+    "role": "chris",
+    "en": "Today, this morning - kids here will wake up to the burning ruins of New York. And it’s my fault!",
+    "tr": "Bugün, daha bu sabah, buradaki çocuklar gözlerini açıp Nü York'un alevler içindeki yıkıntılarını görecekler. Hepsi benim suçum!",
+    "span": [
+     28.82,
+     36.2
+    ]
+   },
+   {
+    "id": "mc10_05_isabella",
+    "role": "isabella",
+    "en": "No, it isn’t! This is our land – you helped us remember what’s so great about it. It may be hard to define, but when you haven’t got it anymore, you know exactly what it is. It’s about loss – and I don’t wanna lose you.",
+    "tr": "Hayır, değil! Burası bizim vatanımız. Burayı bu kadar özel kılan şeyi bize sen hatırlattın. Belki kelimelere dökmek zor ama elinden gidince ne olduğunu çok iyi anlıyorsun. Mesele kaybetmek... Ben de seni kaybetmek istemiyorum.",
+    "span": [
+     36.6,
+     51.66
+    ]
+   },
+   {
+    "id": "mc10_06_chris",
+    "role": "chris",
+    "en": ". . . you. . . you'd better go.",
+    "tr": "... Sen... en iyisi git.",
+    "span": [
+     52.04,
+     55.28
+    ]
+   },
+   {
+    "id": "mc10_07_isabella",
+    "role": "isabella",
+    "en": "You're saying that like. . . you might change your mind.",
+    "tr": "Öyle bir söylüyorsun ki... sanki fikrini değiştirebilirsin.",
+    "span": [
+     55.28,
+     58.82
+    ]
+   },
+   {
+    "id": "mc10_08_chris",
+    "role": "chris",
+    "en": "That's why it's better that you go.",
+    "tr": "İşte o yüzden gitsen daha iyi.",
+    "span": [
+     59.18,
+     60.72
+    ]
+   },
+   {
+    "id": "mc10_09_bagzton",
+    "role": "bagzton",
+    "en": "Hey, guys – you’re gonna miss the party – oh, did I interrupt something? Hey, hey – don't get all mushy on me now! Don't go writing love letters in the sand while I babysit the Kid.",
+    "tr": "Hey, millet! Partiyi kaçıracaksınız! Aa, bir şeyi mi böldüm? Hop hop, hemen sulugözlülük etmeyin bakalım! Ben Ufaklık'a dadılık ederken siz de tutup kuma aşk mektupları yazmayın ha!",
+    "span": [
+     79.82,
+     90.28
+    ]
+   },
+   {
+    "id": "mc10_11_bagzton",
+    "role": "bagzton",
+    "en": "No. . . wait, I was just saying. . . aw, man – am I gonna stand here at the end, looking like an idiot?",
+    "tr": "Hayır... Durun, ben sadece şey diyordum... Of be, sonunda böyle aptal gibi dikilip kalacak mıyım burada?",
+    "span": [
+     91.42,
+     98.76
+    ]
+   },
+   {
+    "id": "mc10_12_bagzton",
+    "role": "bagzton",
+    "en": "Look, I mean I'm just like everyone else - I have dreams too. I want the same things! Sometimes I can't say it right - it's, uh. . . all about loving your fellow man right? Even if it takes losing your whole world to find them.",
+    "tr": "Bakın, ben de herkes gibiyim. Benim de hayallerim var. Ben de aynı şeyleri istiyorum! Bazen doğru dürüst anlatamıyorum. Yani, şey... Önemli olan insanın insanı sevmesi, değil mi? Seveceğin insanları bulmak için bütün dünyanı kaybetmen gerekse bile.",
+    "span": [
+     99.56,
+     115.22
+    ]
+   }
+  ]
+ }
+]

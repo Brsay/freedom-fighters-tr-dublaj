@@ -1,0 +1,4 @@
+numpy
+soundfile
+# ara sahneler için (isteğe bağlı):
+# demucs

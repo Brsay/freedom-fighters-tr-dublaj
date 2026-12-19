@@ -10,6 +10,18 @@ Freedom Fighters'ın (Steam, AppID 1347780) İngilizce seslendirmelerini, oyunda
 - **Jones istisnası**: Jones'un sesi ElevenLabs'te 8 denemede de "blocked voice" diye reddedildi. `%8` tizleştirilmiş referans + `remove_background_noise=true` ile klon kabul edildi (betik bunu otomatik dener).
 - **Metinler**: Türkçe uyarlamalar İngilizce repliklere göre yazıldı ve karakter ağzına/süreye sığdırıldı; `data/dialogue.json` ve `data/cutscenes.json` içinde.
 
+## Hazır paket (en kolay yol)
+
+Python, ffmpeg ya da API anahtarıyla uğraşmak istemeyenler için sesler önceden üretilmiş hâlde Releases'te duruyor:
+
+**https://github.com/Brsay/freedom-fighters-tr-dublaj/releases/latest**
+
+1. `freedom-fighters-tr-dublaj-v1.0.zip` dosyasını indirip bir klasöre çıkarın.
+2. Oyunu kapatın, `kur.bat` dosyasına çift tıklayın (oyun varsayılan Steam klasöründe değilse sorduğunda `streams.wav`'ın bulunduğu klasörü yapıştırın).
+3. Orijinal dosyalar oyun klasöründeki `_tr_dublaj_yedek` klasörüne yedeklenir; `geri_al.bat` ile İngilizce seslere dönülür.
+
+Paketin içinde `streams.wav`, güncellenmiş 17 WHD başlık dosyası, iki bat dosyası ve `KURULUM.txt` var; Python gerekmez.
+
 ## Gerekenler
 
 - Windows (varsayılan oyun yolu `C:/Steam/steamapps/common/Freedom_Fighters`, `FF_GAME_DIR` ile değiştirilebilir)

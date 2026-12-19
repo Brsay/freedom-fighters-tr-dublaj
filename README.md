@@ -2,8 +2,6 @@
 
 Freedom Fighters'ın (Steam, AppID 1347780) İngilizce seslendirmelerini, oyundaki orijinal seslendirmenlerin tınısını koruyarak Türkçeye çeviren bir araç seti. Oyun içi diyaloglar (2.913 replik) ve ara sahneler (9 sahne, 54 replik) ElevenLabs Eleven v4 ile yeniden seslendirilip oyunun `streams.wav` dosyasına yazılıyor.
 
-Ses dosyaları repoda yok: herkes kendi oyun kopyasından, kendi ElevenLabs anahtarıyla üretiyor. Repodaki `data/` klasöründe tüm repliklerin Türkçe metni, ofset/kare bilgileri ve sahne zamanlamaları hazır duruyor.
-
 ## Ne yapıldı, ne düzeltildi
 
 - **Oyun içi diyaloglar**: `streams.wav` içindeki 2.913 IMA ADPCM repliğinin ofset ve kare sayıları çıkarıldı. Her replik hedef kare sayısına oturtulup (gerekirse hafif hızlandırılıp) 512 baytlık IMA bloklarına paketlendi; repliklerin dışındaki baytlara dokunulmadı.

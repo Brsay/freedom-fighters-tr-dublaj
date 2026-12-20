@@ -7,6 +7,7 @@ Freedom Fighters'ın (Steam, AppID 1347780) İngilizce seslendirmelerini, oyunda
 - **Oyun içi diyaloglar**: `streams.wav` içindeki 2.913 IMA ADPCM repliğinin ofset ve kare sayıları çıkarıldı. Her replik hedef kare sayısına oturtulup (gerekirse hafif hızlandırılıp) 512 baytlık IMA bloklarına paketlendi; repliklerin dışındaki baytlara dokunulmadı.
 - **Ara sahneler**: 9 sahnenin Ogg Vorbis sesleri orijinal İngilizce vokallerden ayrılıp (demucs) Türkçe repliklerle mikslendi. Ogg'ları orijinal boyuta doldurunca (sona sıfır ekleyince) oyun/ffmpeg çözümlemede hata veriyordu; çözüm olarak Ogg'lar gerçek boyutunda bırakıldı ve Scene WHD başlıklarındaki boyut alanı güncellendi. Aynı başlık listesi 17 WHD dosyasında 153 kez tekrarlandığı için hepsi yamalandı.
 - **Sesler**: 55 farklı rol için orijinal İngilizce kayıtlardan Instant Voice Clone üretildi. Starter plandaki 10 ses slotunu aşmamak için klonlar sırayla eklenip siliniyor.
+- **Jones istisnası**: Jones'un sesi ElevenLabs'te 8 denemede de "blocked voice" diye reddedildi. `%8` tizleştirilmiş referans + `remove_background_noise=true` ile klon kabul edildi (betik bunu otomatik dener).
 - **Metinler**: Türkçe uyarlamalar İngilizce repliklere göre yazıldı ve karakter ağzına/süreye sığdırıldı; `data/dialogue.json` ve `data/cutscenes.json` içinde.
 
 ## Hazır paket (en kolay yol)
@@ -15,15 +16,17 @@ Python, ffmpeg ya da API anahtarıyla uğraşmak istemeyenler için sesler önce
 
 **https://github.com/Brsay/freedom-fighters-tr-dublaj/releases/latest**
 
-1. `freedom-fighters-tr-dublaj-v1.0.zip` dosyasını indirip bir klasöre çıkarın.
-2. Oyunu kapatın, `kur.bat` dosyasına çift tıklayın (oyun varsayılan Steam klasöründe değilse sorduğunda `streams.wav`'ın bulunduğu klasörü yapıştırın).
-3. Orijinal dosyalar oyun klasöründeki `_tr_dublaj_yedek` klasörüne yedeklenir; `geri_al.bat` ile İngilizce seslere dönülür.
+1. `freedom-fighters-tr-dublaj-v1.1.zip` dosyasını indirin, oyunu kapatın.
+2. Arşivdeki her şeyi oyun klasörüne çıkarın (üzerine yazmayı onaylayın):
+   `C:\Program Files (x86)\Steam\steamapps\common\Freedom_Fighters`
+   (Steam kütüphaneniz başka yerdeyse oradaki `Freedom_Fighters` klasörü.)
+3. Oyunu başlatın. Bat dosyası, ek kurulum yok.
 
-Paketin içinde `streams.wav`, güncellenmiş 17 WHD başlık dosyası, iki bat dosyası ve `KURULUM.txt` var; Python gerekmez.
+Arşivde `streams.wav`, `Scenes/Cutscenes/MovieCuts/...` altındaki güncellenmiş 17 WHD dosyası ve `KURULUM.txt` var. Geri dönmek için `orijinal_ingilizce_streams.zip` dosyasını aynı şekilde oyun klasörüne çıkarın.
 
 ## Gerekenler
 
-- Windows (varsayılan oyun yolu `C:/Steam/steamapps/common/Freedom_Fighters`, `FF_GAME_DIR` ile değiştirilebilir)
+- Windows (varsayılan oyun yolu `C:/Program Files (x86)/Steam/steamapps/common/Freedom_Fighters`, `FF_GAME_DIR` ile değiştirilebilir)
 - Python 3.10+ (`pip install -r requirements.txt` → numpy, soundfile)
 - `ffmpeg` PATH'te
 - ElevenLabs hesabı ve API anahtarı. Instant Voice Cloning desteği için Starter plan yeterli (işin tamamı için ~35.000 kredi; 55 ses slot rotasyonla tek tek eklenir)

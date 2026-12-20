@@ -4,8 +4,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WORK = Path(os.environ.get("FF_WORK", ROOT / "work"))
 DATA = ROOT / "data"
-DEFAULT_GAME = Path("C:/Steam/steamapps/common/Freedom_Fighters")
-GAME = Path(os.environ.get("FF_GAME_DIR", r"C:/Steam/steamapps/common/Freedom_Fighters"))
+DEFAULT_GAME = Path("C:/Program Files (x86)/Steam/steamapps/common/Freedom_Fighters")
+GAME = Path(os.environ.get("FF_GAME_DIR", r"C:/Program Files (x86)/Steam/steamapps/common/Freedom_Fighters"))
 STREAMS = GAME / "streams.wav"
 CUTSCENE_DIR = GAME / "Scenes" / "Cutscenes"
 API_BASE = "https://api.elevenlabs.io"

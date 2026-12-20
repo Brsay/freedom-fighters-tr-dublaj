@@ -7,7 +7,6 @@ Freedom Fighters'ın (Steam, AppID 1347780) İngilizce seslendirmelerini, oyunda
 - **Oyun içi diyaloglar**: `streams.wav` içindeki 2.913 IMA ADPCM repliğinin ofset ve kare sayıları çıkarıldı. Her replik hedef kare sayısına oturtulup (gerekirse hafif hızlandırılıp) 512 baytlık IMA bloklarına paketlendi; repliklerin dışındaki baytlara dokunulmadı.
 - **Ara sahneler**: 9 sahnenin Ogg Vorbis sesleri orijinal İngilizce vokallerden ayrılıp (demucs) Türkçe repliklerle mikslendi. Ogg'ları orijinal boyuta doldurunca (sona sıfır ekleyince) oyun/ffmpeg çözümlemede hata veriyordu; çözüm olarak Ogg'lar gerçek boyutunda bırakıldı ve Scene WHD başlıklarındaki boyut alanı güncellendi. Aynı başlık listesi 17 WHD dosyasında 153 kez tekrarlandığı için hepsi yamalandı.
 - **Sesler**: 55 farklı rol için orijinal İngilizce kayıtlardan Instant Voice Clone üretildi. Starter plandaki 10 ses slotunu aşmamak için klonlar sırayla eklenip siliniyor.
-- **Jones istisnası**: Jones'un sesi ElevenLabs'te 8 denemede de "blocked voice" diye reddedildi. `%8` tizleştirilmiş referans + `remove_background_noise=true` ile klon kabul edildi (betik bunu otomatik dener).
 - **Metinler**: Türkçe uyarlamalar İngilizce repliklere göre yazıldı ve karakter ağzına/süreye sığdırıldı; `data/dialogue.json` ve `data/cutscenes.json` içinde.
 
 ## Hazır paket (en kolay yol)
